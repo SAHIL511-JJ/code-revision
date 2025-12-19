@@ -68,5 +68,7 @@
 for i in range(1,6,2):
     print(i)
 
+\n
+
 for i in range(1,50,3):
     print(i)
