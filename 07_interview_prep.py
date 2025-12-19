@@ -5,7 +5,7 @@
 # 0, 1, 1, 2, 3, 5, 8...
 # Each number is the sum of the two preceding ones.
 def print_fibonacci(n):
-    print(f"\n--- Fibonacci (First {n} numbers) ---")
+    print("\n--- Fibonacci (First", n, "numbers) ---")
     a, b = 0, 1
     # We want to print 'n' numbers.
     for _ in range(n):
@@ -17,7 +17,7 @@ def print_fibonacci(n):
 # 2. Check Palindrome
 # A word that reads the same backward as forward (e.g., "madam", "racecar").
 def is_palindrome(word):
-    print(f"\n--- Checking Palindrome: '{word}' ---")
+    print("\n--- Checking Palindrome:", word, "---")
     # Clean the word: lowercase it
     clean_word = word.lower()
     
@@ -35,7 +35,7 @@ def is_palindrome(word):
 # A number where the sum of its digits raised to the power of the number of digits equals the number itself.
 # Example: 153 (3 digits) -> 1^3 + 5^3 + 3^3 = 1 + 125 + 27 = 153
 def is_armstrong(number):
-    print(f"\n--- Checking Armstrong: {number} ---")
+    print("\n--- Checking Armstrong:", number, "---")
     # 1. Convert to string to count digits easily
     str_num = str(number)
     num_digits = len(str_num)
@@ -51,9 +51,9 @@ def is_armstrong(number):
         temp_num = temp_num // 10      # Remove last digit (e.g., 153 // 10 = 15)
         
     if total == number:
-        print(f"YES! {number} is an Armstrong number.")
+        print("YES!", number, "is an Armstrong number.")
     else:
-        print(f"NO. {number} is NOT (Sum was {total}).")
+        print("NO.", number, "is NOT (Sum was", str(total) + ").")
 
 # --- verify execution ---
 # Let's run them to test!

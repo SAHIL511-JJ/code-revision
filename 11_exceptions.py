@@ -39,7 +39,7 @@ except ZeroDivisionError:
 except ValueError:
     print("Invalid value!")
 except Exception as e:
-    print(f"Some other error: {e}")
+    print("Some other error:", e)
 
 
 # ============================================
@@ -53,7 +53,7 @@ except ZeroDivisionError:
     print("Division error!")
 else:
     # Runs ONLY if no exception occurred
-    print(f"Success! Result: {result}")
+    print("Success! Result:", result)
 finally:
     # ALWAYS runs, error or not (good for cleanup)
     print("This always runs.")
@@ -67,12 +67,12 @@ print("\n--- PART 5: raise ---")
 def check_age(age):
     if age < 0:
         raise ValueError("Age cannot be negative!")
-    print(f"Age is valid: {age}")
+    print("Age is valid:", age)
 
 try:
     check_age(-5)
 except ValueError as e:
-    print(f"Caught error: {e}")
+    print("Caught error:", e)
 
 
 # ============================================

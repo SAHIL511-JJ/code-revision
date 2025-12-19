@@ -16,7 +16,7 @@ text = "Hello, my email is test@example.com"
 # search() - Find first match
 match = re.search("email", text)
 if match:
-    print(f"Found '{match.group()}' at position {match.start()}")
+    print("Found", match.group(), "at position", match.start())
 
 # findall() - Find all matches
 text2 = "cat bat rat sat"

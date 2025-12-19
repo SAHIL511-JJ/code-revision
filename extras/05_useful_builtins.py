@@ -16,7 +16,7 @@ fruits = ["apple", "banana", "cherry"]
 
 # With enumerate (clean!)
 for index, fruit in enumerate(fruits):
-    print(f"{index}: {fruit}")
+    print(index, ":", fruit)
 
 
 # ============================================
@@ -29,7 +29,7 @@ ages = [25, 30, 35]
 cities = ["NYC", "LA", "Chicago"]
 
 for name, age, city in zip(names, ages, cities):
-    print(f"{name} is {age} from {city}")
+    print(name, "is", age, "from", city)
 
 # Create dict from two lists
 name_age = dict(zip(names, ages))

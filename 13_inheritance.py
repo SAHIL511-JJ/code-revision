@@ -15,21 +15,21 @@ class Animal:
         self.name = name
     
     def speak(self):
-        print(f"{self.name} makes a sound.")
+        print(self.name, "makes a sound.")
     
     def sleep(self):
-        print(f"{self.name} is sleeping... Zzz")
+        print(self.name, "is sleeping... Zzz")
 
 
 # Child class (also called Derived class or Subclass)
 class Dog(Animal):  # Dog inherits from Animal
     def speak(self):  # Override the parent method
-        print(f"{self.name} says: Woof!")
+        print(self.name, "says: Woof!")
 
 
 class Cat(Animal):
     def speak(self):
-        print(f"{self.name} says: Meow!")
+        print(self.name, "says: Meow!")
 
 
 # Usage
@@ -54,7 +54,7 @@ class Vehicle:
         self.model = model
     
     def info(self):
-        print(f"Vehicle: {self.brand} {self.model}")
+        print("Vehicle:", self.brand, self.model)
 
 
 class Car(Vehicle):
@@ -66,7 +66,7 @@ class Car(Vehicle):
     
     def info(self):
         super().info()  # Call parent's info
-        print(f"Fuel: {self.fuel_type}")
+        print("Fuel:", self.fuel_type)
 
 
 my_car = Car("Toyota", "Camry", "Petrol")
@@ -104,8 +104,8 @@ duck.quack()  # Own method
 # ============================================
 print("\n--- PART 4: isinstance & issubclass ---")
 
-print(f"Is dog an Animal? {isinstance(dog, Animal)}")      # True
-print(f"Is Dog a subclass of Animal? {issubclass(Dog, Animal)}")  # True
+print("Is dog an Animal?", isinstance(dog, Animal))      # True
+print("Is Dog a subclass of Animal?", issubclass(Dog, Animal))  # True
 
 
 # ============================================

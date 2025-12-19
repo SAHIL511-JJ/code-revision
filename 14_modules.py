@@ -12,19 +12,19 @@ print("--- PART 1: Built-in Modules ---")
 
 import math
 
-print(f"Pi: {math.pi}")
-print(f"Square root of 16: {math.sqrt(16)}")
-print(f"2 to the power 3: {math.pow(2, 3)}")
+print("Pi:", math.pi)
+print("Square root of 16:", math.sqrt(16))
+print("2 to the power 3:", math.pow(2, 3))
 
 import random
 
-print(f"Random number 1-10: {random.randint(1, 10)}")
-print(f"Random choice: {random.choice(['apple', 'banana', 'cherry'])}")
+print("Random number 1-10:", random.randint(1, 10))
+print("Random choice:", random.choice(['apple', 'banana', 'cherry']))
 
 import datetime
 
 now = datetime.datetime.now()
-print(f"Current date/time: {now}")
+print("Current date/time:", now)
 
 
 # ============================================
@@ -57,7 +57,7 @@ print("\n--- PART 3: Custom Modules ---")
 # Any .py file is a module!
 # If you have a file called myutils.py with:
 #   def greet(name):
-#       return f"Hello, {name}!"
+#       return "Hello, " + name
 #
 # You can import it:
 #   import myutils
@@ -78,7 +78,7 @@ print("\n--- PART 4: __name__ ---")
 # If run directly: __name__ == "__main__"
 # If imported: __name__ == the module name
 
-print(f"This file's __name__: {__name__}")
+print("This file's __name__:", __name__)
 
 # Common pattern to prevent code from running when imported:
 if __name__ == "__main__":
@@ -102,7 +102,7 @@ print("\n--- PART 5: Useful Modules ---")
 # itertools   - Iteration tools
 
 import os
-print(f"Current directory: {os.getcwd()}")
+print("Current directory:", os.getcwd())
 
 import sys
-print(f"Python version: {sys.version}")
+print("Python version:", sys.version)

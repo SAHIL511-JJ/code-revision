@@ -12,7 +12,7 @@
 print("--- PART 1: True or False ---")
 
 age = 18
-print(f"age = {age}")
+print("age =", age)
 
 # Question: Is age equal to 18?
 print("Is age == 18?  Answer:", age == 18)   # True
@@ -47,13 +47,13 @@ print("\n--- PART 2: If Statement (Weather Check) ---")
 temperature = int(input("Enter the temperature (in Celsius): "))
 
 if temperature > 30:
-    print("🥵 It's HOT! Drink water.")
+    print("It's HOT! Drink water.")
 elif temperature > 20:
-    print("😊 Nice weather!")
+    print("Nice weather!")
 elif temperature > 10:
-    print("🧥 A bit cold. Wear a light jacket.")
+    print("A bit cold. Wear a light jacket.")
 else:
-    print("🥶 FREEZING! Stay warm!")
+    print("FREEZING! Stay warm!")
 
 # IMPORTANT: Python uses INDENTATION (the 4 spaces) to know what belongs to the 'if'.
 # The print below is NOT indented, so it runs no matter what.
@@ -93,10 +93,10 @@ print("\n--- PART 4: Movie Ticket ---")
 age = int(input("Enter your age: "))
 
 if age < 5:
-    print("🎟️ FREE ticket!")
+    print("FREE ticket!")
 elif age <= 12:
-    print("🎟️ Child ticket: ₹50")
+    print("Child ticket: Rs.50")
 elif age <= 60:
-    print("🎟️ Adult ticket: ₹150")
+    print("Adult ticket: Rs.150")
 else:
-    print("🎟️ Senior ticket: ₹80")
+    print("Senior ticket: Rs.80")

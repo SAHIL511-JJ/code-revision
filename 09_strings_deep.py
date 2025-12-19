@@ -96,10 +96,9 @@ print("Hi, " + name + ". You are " + str(age))
 # Method 2: .format() (older)
 print("Hi, {}. You are {}".format(name, age))
 
-# Method 3: f-strings (BEST - Python 3.6+)
-print(f"Hi, {name}. You are {age}")
+# Method 3: Using commas in print (simplest)
+print("Hi,", name + ". You are", age)
 
-# f-string tricks
+# Formatting numbers
 price = 19.5
-print(f"Price: {price:.2f}")       # Price: 19.50 (2 decimals)
-print(f"Padded: {age:05d}")        # Padded: 00020 (5 digits)
+print("Price:", round(price, 2))       # Price: 19.5

@@ -5,19 +5,19 @@
 print("--- Counting to 5 ---")
 # range(start, stop) - stop is EXCLUSIVE (count up to but not including)
 for i in range(1, 6):
-    print(f"Number: {i}")
+    print("Number:", i)
 
 print("\n--- Counting by 2s ---")
 # range(start, stop, step)
 for i in range(0, 11, 2):
-    print(f"Even number: {i}")
+    print("Even number:", i)
 
 # 2. The `while` Loop
 # Used when you want to repeat AS LONG AS a condition is true.
 print("\n--- Countdown ---")
 count = 5
 while count > 0:
-    print(f"Counting down... {count}")
+    print("Counting down...", count)
     count = count - 1  # Important: Change the variable to avoid INFINITE LOOPS!
 print("Blastoff!")
 
@@ -47,4 +47,4 @@ while True:  # Infinite loop, broken by 'break'
         break
     total += num
 
-print(f"Final Total: {total}")
+print("Final Total:", total)

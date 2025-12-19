@@ -13,7 +13,7 @@ greet()  # Calling the function
 # 2. Parameters and Arguments
 # Pass data into functions.
 def greet_person(name):
-    print(f"Hello, {name}!")
+    print("Hello,", name)
 
 print("\n--- Function with Arguments ---")
 greet_person("Alice")
@@ -27,13 +27,13 @@ def add_numbers(a, b):
 
 print("\n--- Return Values ---")
 sum_val = add_numbers(5, 7)
-print(f"5 + 7 = {sum_val}")
+print("5 + 7 =", sum_val)
 
-print(f"10 + 20 = {add_numbers(10, 20)}")
+print("10 + 20 =", add_numbers(10, 20))
 
 # 4. Default Arguments
 def describe_pet(pet_name, animal_type="dog"):
-    print(f"I have a {animal_type} named {pet_name}.")
+    print("I have a", animal_type, "named", pet_name)
 
 print("\n--- Default Arguments ---")
 describe_pet("Buddy")             # Uses default "dog"

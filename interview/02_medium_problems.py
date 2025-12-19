@@ -177,4 +177,4 @@ def group_anagrams(words):
 print("10. Group anagrams:")
 result = group_anagrams(["eat", "tea", "tan", "ate", "nat", "bat"])
 for group in result:
-    print(f"    {group}")
+    print("   ", group)

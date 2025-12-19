@@ -31,10 +31,10 @@ class Dog:
     
     # Method (a function inside a class)
     def bark(self):
-        print(f"{self.name} says: Woof!")
+        print(self.name, "says: Woof!")
     
     def describe(self):
-        print(f"{self.name} is {self.age} years old.")
+        print(self.name, "is", self.age, "years old.")
 
 
 # Creating objects (instances of the class)
@@ -44,7 +44,7 @@ dog2 = Dog("Max", 5)
 dog1.bark()        # Buddy says: Woof!
 dog2.describe()    # Max is 5 years old.
 
-print(f"Species: {dog1.species}")  # Canis familiaris
+print("Species:", dog1.species)  # Canis familiaris
 
 
 # ============================================
@@ -53,11 +53,11 @@ print(f"Species: {dog1.species}")  # Canis familiaris
 print("\n--- PART 3: Modifying ---")
 
 dog1.age = 4
-print(f"{dog1.name} is now {dog1.age} years old.")
+print(dog1.name, "is now", dog1.age, "years old.")
 
 # Adding new attribute (Python allows this!)
 dog1.color = "brown"
-print(f"{dog1.name} is {dog1.color}.")
+print(dog1.name, "is", dog1.color)
 
 
 # ============================================
@@ -72,17 +72,17 @@ class BankAccount:
     
     def deposit(self, amount):
         self.balance += amount
-        print(f"Deposited ₹{amount}. New balance: ₹{self.balance}")
+        print("Deposited Rs.", amount, "- New balance: Rs.", self.balance)
     
     def withdraw(self, amount):
         if amount > self.balance:
             print("Insufficient funds!")
         else:
             self.balance -= amount
-            print(f"Withdrew ₹{amount}. New balance: ₹{self.balance}")
+            print("Withdrew Rs.", amount, "- New balance: Rs.", self.balance)
     
     def show_balance(self):
-        print(f"{self.owner}'s balance: ₹{self.balance}")
+        print(self.owner + "'s balance: Rs.", self.balance)
 
 
 # Using the class

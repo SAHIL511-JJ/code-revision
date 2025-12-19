@@ -56,10 +56,17 @@
 # else:
 #     print("your great become terry davis")    
 
-has_aadhaar=True
-has_pan=False
+# has_aadhaar=True
+# has_pan=False
 
-if has_aadhaar and has_pan:
-    print("alright shithead enter india:")
-else:
-    print("sybau")
+# if has_aadhaar and has_pan:
+#     print("alright shithead enter india:")
+# else:
+#     print("sybau")
+
+
+for i in range(1,6,2):
+    print(i)
+
+for i in range(1,50,3):
+    print(i)

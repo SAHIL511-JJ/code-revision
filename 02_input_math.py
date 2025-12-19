@@ -5,7 +5,7 @@
 # It ALWAYS returns a string (text), even if you type a number.
 print("--- User Input ---")
 name = input("What is your name? ")
-print(f"Nice to meet you, {name}!")
+print("Nice to meet you,", name)
 
 # 2. Basic Math & Converting Types
 # Since input() gives a string, we must convert it to int or float to do math.
@@ -26,11 +26,11 @@ subtraction = num1 - num2
 multiplication = num1 * num2
 division = num1 / num2
 
-print(f"Results for {num1} and {num2}:")
-print(f"Addition (+): {addition}")
-print(f"Subtraction (-): {subtraction}")
-print(f"Multiplication (*): {multiplication}")
-print(f"Division (/): {division}")
+print("Results for", num1, "and", num2, ":")
+print("Addition (+):", addition)
+print("Subtraction (-):", subtraction)
+print("Multiplication (*):", multiplication)
+print("Division (/):", division)
 
 # Extra: String Concatenation vs Math Addition
 print("\n--- String vs Number ---")

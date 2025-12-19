@@ -56,7 +56,7 @@ print("After deleting is_enrolled:", student)
 
 # Remove and return value
 course = student.pop("course")
-print(f"Popped course: {course}")
+print("Popped course:", course)
 print("Remaining:", student)
 
 
@@ -70,17 +70,17 @@ person = {"name": "Alice", "age": 25, "city": "Delhi"}
 # Loop through keys
 print("Keys:")
 for key in person:
-    print(f"  {key}")
+    print(" ", key)
 
 # Loop through values
 print("Values:")
 for value in person.values():
-    print(f"  {value}")
+    print(" ", value)
 
 # Loop through both (most useful!)
 print("Key-Value pairs:")
 for key, value in person.items():
-    print(f"  {key} -> {value}")
+    print(" ", key, "->", value)
 
 
 # ============================================
